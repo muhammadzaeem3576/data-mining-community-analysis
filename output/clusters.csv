@@ -1,0 +1,11 @@
+cluster,size,share_pct,top_terms,topic_name
+0,1539,8.2,"package, registry, dependency, version, environment, project, registered, load, update, extension","Packages, registry & dependencies"
+1,2062,11.0,"array, thread, loop, memory, allocation, faster, performance, operation, task, allocate","Performance, arrays & multithreading"
+2,3882,20.8,"data, plot, vector, line, result, variable, method, documentation, argument, macro","Data, plotting & general methods"
+3,865,4.6,"issue, open, open issue, fix, github, opened, bug, opened issue, repo, fixed",GitHub issues & bug fixing
+4,798,4.3,"error, message, error message, throw, function, issue, throw error, package, getting, line",Errors & troubleshooting
+5,1460,7.8,"function, argument, variable, return, global, method, function function, anonymous, anonymous function, parameter","Functions, arguments & variables"
+6,2989,16.0,"language, python, library, feature, year, performance, release, compiler, comment, discussion",Language ecosystem & Python comparison
+7,1851,9.9,"environment, window, project, repl, notebook, vscode, pluto, install, directory, script","Tools, REPL & development environment"
+8,1889,10.1,"model, matrix, constraint, solver, jump, solve, algorithm, variable, optimization, equation","Optimization, matrices & solvers"
+9,1353,7.2,"type, function, dispatch, method, concrete, abstract, parameter, array, field, type parameter","Types, dispatch & type stability"

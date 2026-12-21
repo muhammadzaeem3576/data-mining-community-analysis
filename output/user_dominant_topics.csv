@@ -1,0 +1,941 @@
+user,dominant_cluster,n,community,pagerank,degree,topic_name
+00krishna,0,3,7,0.00024259425110205072,3,"Packages, registry & dependencies"
+00shiv,9,2,0,0.00020454077165073042,2,"Types, dispatch & type stability"
+1153dent,2,9,13,0.0013048595867309462,17,"Data, plotting & general methods"
+13299118606,1,2,10,0.00023783546287216536,4,"Performance, arrays & multithreading"
+70Gage70,0,1,10,0.00025859355872435584,5,"Packages, registry & dependencies"
+AGoh2019,0,1,9,0.00028733038585909004,6,"Packages, registry & dependencies"
+AMJ,6,10,9,0.000970303899684973,29,Language ecosystem & Python comparison
+ANasc,4,1,1,0.00022649596690541227,3,Errors & troubleshooting
+AS_92,4,4,5,0.00033819809174295194,4,Errors & troubleshooting
+A_C,8,5,8,0.00041901352438324384,4,"Optimization, matrices & solvers"
+A_M,8,5,3,0.00094026991088994,6,"Optimization, matrices & solvers"
+AdamR,4,2,3,0.00040582792280915964,5,Errors & troubleshooting
+Ahmed_Salih,1,32,11,0.004047288752122897,58,"Performance, arrays & multithreading"
+Akatz,5,1,2,0.0002216620861041772,6,"Functions, arguments & variables"
+Alec_Loudenback,6,2,0,0.0006612073978086108,26,Language ecosystem & Python comparison
+Alex_Tantos,0,1,5,0.00033742801574627686,7,"Packages, registry & dependencies"
+Alexander-Barth,2,3,6,0.00044596805333045153,11,"Data, plotting & general methods"
+AlexanderNenninger,2,1,0,0.0002419243346369862,7,"Data, plotting & general methods"
+Amro,1,22,12,0.0023843519760546475,25,"Performance, arrays & multithreading"
+Amval,6,9,1,0.0003826217638801669,13,Language ecosystem & Python comparison
+Antonino_Gandolfo,4,3,1,0.0003805496372989834,2,Errors & troubleshooting
+Antonio_De_Felice,2,2,9,0.00018541698883123487,1,"Data, plotting & general methods"
+AntonoK,2,4,14,0.0003999021301047751,2,"Data, plotting & general methods"
+AsgerHB,2,2,5,0.0002486300736751878,3,"Data, plotting & general methods"
+Ashlin_Harris,7,3,4,0.000380587723885129,7,"Tools, REPL & development environment"
+Ashu,0,2,2,0.00041676952169578335,8,"Packages, registry & dependencies"
+Ashwani_Rathee,6,7,5,0.0006421259109657183,17,Language ecosystem & Python comparison
+Atiyah,9,5,4,0.0003198032655290777,3,"Types, dispatch & type stability"
+Audrius-St,7,3,5,0.0002961740997411711,6,"Tools, REPL & development environment"
+Austin_Weber,2,2,10,0.0003083167797627046,3,"Data, plotting & general methods"
+Axze-rgb,2,3,14,0.00021273813578472775,4,"Data, plotting & general methods"
+BLI,8,10,10,0.001448269035073872,15,"Optimization, matrices & solvers"
+BMval,0,1,7,0.0003410906171295387,5,"Packages, registry & dependencies"
+BVPs,7,2,10,0.00021096730583578216,4,"Tools, REPL & development environment"
+Balinus,2,2,5,0.0002827861461753361,6,"Data, plotting & general methods"
+BambOoxX,8,6,0,0.0007883279835320068,14,"Optimization, matrices & solvers"
+Barget,6,10,0,0.0009995638056723962,29,Language ecosystem & Python comparison
+BeastyBlacksmith,2,4,10,0.0005115767519191392,9,"Data, plotting & general methods"
+Benny,9,64,0,0.007348552668573152,123,"Types, dispatch & type stability"
+Bernard_GODARD,2,2,1,0.00022614440867812832,3,"Data, plotting & general methods"
+Bill_Holmes,6,3,1,0.0006646139306857905,12,Language ecosystem & Python comparison
+Billpete002,2,2,14,0.00044234155228123963,3,"Data, plotting & general methods"
+BioTurboNick,0,7,0,0.0008997523397658616,26,"Packages, registry & dependencies"
+Bizzi,2,4,1,0.0013156810213847997,30,"Data, plotting & general methods"
+Boris,6,5,9,0.000368341744002764,8,Language ecosystem & Python comparison
+Brian1,1,1,4,0.0002463567472737123,8,"Performance, arrays & multithreading"
+CameronBieganek,2,30,6,0.0032948756568772506,69,"Data, plotting & general methods"
+CarloLucibello,8,3,13,0.0006811158493103935,14,"Optimization, matrices & solvers"
+CarlosContrerasQ12,1,3,8,0.0005050540212691566,7,"Performance, arrays & multithreading"
+CeterisPartybus,2,2,7,0.00027259498740478063,5,"Data, plotting & general methods"
+Charles_Brauer,6,3,0,0.0005943457520683059,13,Language ecosystem & Python comparison
+ChauhanT,8,6,3,0.0004309093303426632,4,"Optimization, matrices & solvers"
+Chiil,0,1,5,0.00013900944669165615,3,"Packages, registry & dependencies"
+Chong_Wang,8,2,0,0.00040127144153951304,9,"Optimization, matrices & solvers"
+ChrisRackauckas,8,150,1,0.02438476239913634,288,"Optimization, matrices & solvers"
+ChrisVL1,2,2,9,0.0004447089574009274,2,"Data, plotting & general methods"
+Christopher_Fisher,6,7,13,0.0018624113790106185,36,Language ecosystem & Python comparison
+Christopher_White,1,1,4,0.00022075762516262607,2,"Performance, arrays & multithreading"
+Clemapfel,7,3,2,0.0004417999921714787,5,"Tools, REPL & development environment"
+CodeGodz,1,11,8,0.0012969496714438115,16,"Performance, arrays & multithreading"
+ConnectedSystems,2,1,6,0.00021566723162173935,4,"Data, plotting & general methods"
+Cougar,2,1,2,0.0001950846639184009,4,"Data, plotting & general methods"
+DNF,2,92,0,0.010744254837576616,215,"Data, plotting & general methods"
+DOT,1,2,8,0.0003933067039295152,13,"Performance, arrays & multithreading"
+Dale_James_Black,1,4,0,0.0007098055160972847,9,"Performance, arrays & multithreading"
+Dan,2,66,2,0.007546279910147179,139,"Data, plotting & general methods"
+DanielVandH,5,5,8,0.0014501426546260758,28,"Functions, arguments & variables"
+Daniel_Lewis,6,2,8,0.0004554192109225394,5,Language ecosystem & Python comparison
+Dario-Rosa85,2,3,6,0.00019547377974692628,3,"Data, plotting & general methods"
+Datseris,2,12,4,0.0020680689152859566,34,"Data, plotting & general methods"
+David_Sagan,2,3,2,0.00041949025449767734,9,"Data, plotting & general methods"
+Deduction42,6,2,6,0.0002519296138227148,4,Language ecosystem & Python comparison
+DerongXu,6,1,2,0.0001868885363388463,1,Language ecosystem & Python comparison
+Devetak,5,3,7,0.00038170907501420496,10,"Functions, arguments & variables"
+Dictino,2,1,8,0.00020035245261577198,1,"Data, plotting & general methods"
+Diego_Javier_Zea,0,1,0,0.00027405104029608557,7,"Packages, registry & dependencies"
+DionysisPap,8,2,10,0.00022027161883062226,1,"Optimization, matrices & solvers"
+DoktorMike,6,11,13,0.0008386222462416856,17,Language ecosystem & Python comparison
+DrChainsaw,2,4,2,0.000397982166513563,8,"Data, plotting & general methods"
+DrPapa,8,3,0,0.00035281320120624497,6,"Optimization, matrices & solvers"
+Eben60,0,9,0,0.0010698896450740563,36,"Packages, registry & dependencies"
+ElOceanografo,6,3,13,0.0005446488337613007,16,Language ecosystem & Python comparison
+Elmo,9,2,11,0.00022470736463279132,4,"Types, dispatch & type stability"
+Elrod,1,50,0,0.0045833775788667866,108,"Performance, arrays & multithreading"
+Ender_L,1,8,8,0.0005640071463333466,7,"Performance, arrays & multithreading"
+Eric_Sadit_Tellez,0,3,12,0.0003078990251011482,6,"Packages, registry & dependencies"
+Ethan-Russell,8,2,3,0.0003225709541284716,3,"Optimization, matrices & solvers"
+Ethan_Diao,8,2,0,0.0002826333609359122,5,"Optimization, matrices & solvers"
+Ethan_Tran,8,7,1,0.0008641692175926925,9,"Optimization, matrices & solvers"
+Euhan,6,7,11,0.00136801341479056,25,Language ecosystem & Python comparison
+FHell,6,4,7,0.0003658994663198845,9,Language ecosystem & Python comparison
+FedeClaudi,6,3,6,0.0003317769774864797,6,Language ecosystem & Python comparison
+FireCrumb,1,1,0,0.00022995240383861718,3,"Performance, arrays & multithreading"
+Firstname_Lastname,8,2,2,0.0003899254199704545,6,"Optimization, matrices & solvers"
+Fliks,6,2,4,0.00031338560434385774,5,Language ecosystem & Python comparison
+ForceBru,8,6,3,0.0009148274846492971,14,"Optimization, matrices & solvers"
+ForestRaven,0,3,13,0.00047391090239556595,11,"Packages, registry & dependencies"
+Fourier,5,3,3,0.0005026678640558677,5,"Functions, arguments & variables"
+FrancisKing,6,3,0,0.0002983873630804147,10,Language ecosystem & Python comparison
+Freya_the_Goddess,2,20,2,0.003867981699488403,46,"Data, plotting & general methods"
+GDufenshuoo,8,4,7,0.00023416984671201048,2,"Optimization, matrices & solvers"
+GHTaarn,7,4,7,0.0004938265560201758,11,"Tools, REPL & development environment"
+GLOBEX_CORP,3,1,0,0.00032728237481121996,7,GitHub issues & bug fixing
+Gadersd,1,3,11,0.0005289401861048174,4,"Performance, arrays & multithreading"
+Gagan_Meena,8,4,3,0.0006727169969071716,9,"Optimization, matrices & solvers"
+George9000,2,1,12,0.00016413845874249717,4,"Data, plotting & general methods"
+GertEhlers27,2,3,2,0.00026448366472821955,3,"Data, plotting & general methods"
+Gian_Marco_Todesco,7,2,5,0.00018510188000798482,2,"Tools, REPL & development environment"
+Gianluca_Fuwa,1,1,0,0.0001944324497521037,4,"Performance, arrays & multithreading"
+Gokhan_Kof,2,1,3,0.00024010430982353948,2,"Data, plotting & general methods"
+Gravlax,2,7,5,0.0007676599017861923,17,"Data, plotting & general methods"
+Guido_Ballabio,3,2,1,0.0003877072318232223,3,GitHub issues & bug fixing
+GunnarFarneback,2,36,7,0.006058992443130938,145,"Data, plotting & general methods"
+GuyFromBosnia,2,1,9,0.00023057375568181048,4,"Data, plotting & general methods"
+HanD,2,11,6,0.0010010609783470464,25,"Data, plotting & general methods"
+Hardik_Sakpal,2,2,12,0.0003092030777426963,5,"Data, plotting & general methods"
+Haro,1,1,2,0.00022095253356151272,2,"Performance, arrays & multithreading"
+Hassan_Alam,8,2,1,0.0002323308518762728,1,"Optimization, matrices & solvers"
+Hawkes,2,1,4,0.0002233861170350422,5,"Data, plotting & general methods"
+HelgavonLichtenstein,2,1,1,0.00024064458491888924,4,"Data, plotting & general methods"
+HelloHelpp,3,1,10,0.0002297488715453809,5,GitHub issues & bug fixing
+HenriDeh,0,2,11,0.0005808700514055762,15,"Packages, registry & dependencies"
+Henrique_Becker,2,27,0,0.002886609606852792,73,"Data, plotting & general methods"
+HoldenCaulfield,7,2,6,0.0002667053114704628,6,"Tools, REPL & development environment"
+Hugo,0,3,7,0.0005874166903644203,15,"Packages, registry & dependencies"
+Ian_L,6,3,9,0.0003534835018083681,6,Language ecosystem & Python comparison
+Ignacio_Loaiza,4,2,7,0.00018027677149690943,1,Errors & troubleshooting
+Impressium,1,2,6,0.0004850931104998151,11,"Performance, arrays & multithreading"
+ImreSamu,6,3,5,0.00021346048824769898,6,Language ecosystem & Python comparison
+Ininterrompue,5,2,13,0.0002102353100316194,7,"Functions, arguments & variables"
+Itzi,2,2,3,0.0004055825907194247,6,"Data, plotting & general methods"
+Iulian.Cioarca,0,2,4,0.0003528973597122831,5,"Packages, registry & dependencies"
+JM_Beckers,8,7,7,0.000556081957834734,7,"Optimization, matrices & solvers"
+J_I,1,3,8,0.0006059734960526819,10,"Performance, arrays & multithreading"
+JackDevine,2,2,2,0.0001482299528366037,2,"Data, plotting & general methods"
+JackStrauss,7,8,2,0.0007956555045893433,13,"Tools, REPL & development environment"
+JackaChou,2,2,3,0.0002936780941989853,4,"Data, plotting & general methods"
+Jake,0,6,2,0.0008977973927114058,33,"Packages, registry & dependencies"
+Jakob,2,3,2,0.00028060163089912207,7,"Data, plotting & general methods"
+James_Fernandez,2,2,1,0.00044860202292549797,4,"Data, plotting & general methods"
+JanG,6,2,13,0.00036771534089101416,6,Language ecosystem & Python comparison
+JanKap,6,4,0,0.0002726883502827786,6,Language ecosystem & Python comparison
+Janssena,1,1,9,0.00022562800481074825,3,"Performance, arrays & multithreading"
+Jcverni,4,1,11,0.0002262510094507043,3,Errors & troubleshooting
+Jean_Michel,0,3,7,0.00040854952606073514,11,"Packages, registry & dependencies"
+Jeff_Emanuel,2,7,3,0.0008528205863397665,19,"Data, plotting & general methods"
+JeffreySarnoff,2,7,7,0.0007967607483009986,16,"Data, plotting & general methods"
+Jeremy,7,2,4,0.00025654401400352137,5,"Tools, REPL & development environment"
+Jian_ZUO,5,5,3,0.0012298674946106393,11,"Functions, arguments & variables"
+Jim,2,1,6,0.00029147726151244576,4,"Data, plotting & general methods"
+John_Boik,2,1,13,0.0003961109124941069,3,"Data, plotting & general methods"
+John_Gibson,8,5,0,0.0005509130001840161,15,"Optimization, matrices & solvers"
+JohnnyChen94,6,2,5,0.0002750187682466254,5,Language ecosystem & Python comparison
+Jollywatt,2,8,0,0.0007718773506401006,25,"Data, plotting & general methods"
+Jonas208,1,2,11,0.00020625155743395822,2,"Performance, arrays & multithreading"
+JonasIsensee,2,1,9,0.00014433959034187649,3,"Data, plotting & general methods"
+JonasWickman,5,1,5,0.00021958812840841584,5,"Functions, arguments & variables"
+Jordan_Cluts,3,2,8,0.0002929758377534792,6,GitHub issues & bug fixing
+Joris_Pinkse,1,2,7,0.00036512106818141255,6,"Performance, arrays & multithreading"
+Jose_Diaz,6,2,10,0.00016685429172210028,4,Language ecosystem & Python comparison
+JosieG,2,2,8,0.0002080077658375349,3,"Data, plotting & general methods"
+JuliaMLTools,3,1,9,0.0002300833168872539,4,GitHub issues & bug fixing
+JuliaQ123,1,1,1,0.000312866824132699,1,"Performance, arrays & multithreading"
+JustCurious,2,3,9,0.00036762409039446,3,"Data, plotting & general methods"
+Jyoti_Sharma,2,2,2,0.00024608388413031163,4,"Data, plotting & general methods"
+KZ-Spectra,2,4,1,0.0006780957142862338,15,"Data, plotting & general methods"
+Kadii,5,3,5,0.0003370192139781272,7,"Functions, arguments & variables"
+Kamath_Laxminarayana,6,2,0,0.00020789040370265902,3,Language ecosystem & Python comparison
+Kanishk,2,2,10,0.0005012070062726133,10,"Data, plotting & general methods"
+Karajan,6,3,10,0.00042114886501717756,5,Language ecosystem & Python comparison
+Keno,8,4,0,0.0003634441307042706,7,"Optimization, matrices & solvers"
+Kirby_Zhang,2,4,6,0.0006952583196826258,18,"Data, plotting & general methods"
+Krastanov,2,15,2,0.002810332354758915,70,"Data, plotting & general methods"
+Kunz-David,3,1,8,0.00014246640465295004,2,GitHub issues & bug fixing
+Kyjor,6,3,0,0.00013758862269997574,2,Language ecosystem & Python comparison
+Larbino1,5,2,1,0.00036128725701526986,7,"Functions, arguments & variables"
+LaurentPlagne,2,12,6,0.001608364164693325,36,"Data, plotting & general methods"
+LeePhillips,2,7,2,0.0006929597794232958,21,"Data, plotting & general methods"
+Leo_I,1,3,0,0.000494235303333254,12,"Performance, arrays & multithreading"
+Leon6,1,4,2,0.0006153707889210434,9,"Performance, arrays & multithreading"
+Leticia-maria,2,1,2,0.0004101043210280185,7,"Data, plotting & general methods"
+Lilith,0,4,5,0.0007885465341572813,23,"Packages, registry & dependencies"
+Lincoln_Hannah,2,4,2,0.0009618891785193441,27,"Data, plotting & general methods"
+Liozou,5,2,10,0.00020503051854887044,4,"Functions, arguments & variables"
+LucasMSpereira,0,3,11,0.0004594442590966008,6,"Packages, registry & dependencies"
+Ludovic_Dumoulin,4,2,4,0.00035626425139439555,3,Errors & troubleshooting
+Luigi_Marongiu,6,1,2,0.00032764545213836884,7,Language ecosystem & Python comparison
+M-PERSIC,4,3,2,0.0006338719286330495,13,Errors & troubleshooting
+MJulia,7,3,5,0.0005121961106295139,9,"Tools, REPL & development environment"
+MacKa,0,2,8,0.0004177178994152548,10,"Packages, registry & dependencies"
+Maddy,2,2,10,0.00030093962441369025,5,"Data, plotting & general methods"
+MarcMush,1,1,6,0.00015828740619199707,2,"Performance, arrays & multithreading"
+Marcell_Havlik,0,3,3,0.0005603757102274374,14,"Packages, registry & dependencies"
+Marco_Nesta,7,2,1,0.0002510223513269946,2,"Tools, REPL & development environment"
+Mason,1,32,0,0.004422245713672402,87,"Performance, arrays & multithreading"
+Mateusz_K,6,5,0,0.0002624719826018362,5,Language ecosystem & Python comparison
+Matilopez06,2,3,2,0.0002577380396446632,4,"Data, plotting & general methods"
+MatthijsCox,6,2,4,0.0002046330428032475,3,Language ecosystem & Python comparison
+Mattriks,2,7,9,0.0006169922704211353,7,"Data, plotting & general methods"
+Maucejo,3,2,4,0.0004145397632170951,7,GitHub issues & bug fixing
+MaxM,7,1,7,0.0002288344333160031,5,"Tools, REPL & development environment"
+Max_Beez,2,7,2,0.0005394971362167285,4,"Data, plotting & general methods"
+MikeB,5,1,10,0.00026001974291054147,3,"Functions, arguments & variables"
+Mikhail_Kagalenko,2,3,10,0.00022789205405752586,3,"Data, plotting & general methods"
+MilesCranmer,9,18,0,0.0024377738054949098,44,"Types, dispatch & type stability"
+MilkshakeForReal,8,2,1,0.00034656997299559004,7,"Optimization, matrices & solvers"
+Mixpap,1,1,1,0.000298693995620193,1,"Performance, arrays & multithreading"
+Moslem_Uddin,7,2,2,0.00030864493980251365,5,"Tools, REPL & development environment"
+Mouad,9,2,0,0.00032743206945521215,5,"Types, dispatch & type stability"
+Murilo_Poloi,7,3,6,0.0002988539853844604,6,"Tools, REPL & development environment"
+N5N3,6,3,8,0.00014073022936775365,2,Language ecosystem & Python comparison
+Naba7,4,2,12,0.00023949819794068063,3,Errors & troubleshooting
+Naceur_Bouziani,7,2,8,0.00029242010216305476,3,"Tools, REPL & development environment"
+Name1,1,2,0,0.0003147782003923707,5,"Performance, arrays & multithreading"
+Nandophi,7,2,9,0.00032330254457356764,4,"Tools, REPL & development environment"
+Nash,6,3,12,0.0004681128294896571,4,Language ecosystem & Python comparison
+Nathan_Boyer,2,12,4,0.001556762143442764,44,"Data, plotting & general methods"
+Nayunis,6,3,0,0.00030341102004440446,4,Language ecosystem & Python comparison
+Nellatur,1,2,0,0.00036628507579571117,6,"Performance, arrays & multithreading"
+Niall,7,5,9,0.0005855237735840492,7,"Tools, REPL & development environment"
+NicholasWMRitchie,6,3,6,0.0002969970129342612,6,Language ecosystem & Python comparison
+Nick1,4,6,1,0.0009238487756035012,6,Errors & troubleshooting
+NiclasMattsson,6,4,5,0.0004492957199583375,15,Language ecosystem & Python comparison
+Nikos_Gianniotis,0,2,7,0.00023050820398061623,4,"Packages, registry & dependencies"
+Nobel_Chowdary,6,1,2,0.0002744055462872923,5,Language ecosystem & Python comparison
+Norman,2,4,7,0.0006201925556262538,13,"Data, plotting & general methods"
+OldSubSailor,7,6,9,0.00040245366997552514,3,"Tools, REPL & development environment"
+Olivier_Merchiers,7,3,5,0.0003815902737780812,6,"Tools, REPL & development environment"
+OmarElrefaei,2,2,0,0.00023985990738903168,7,"Data, plotting & general methods"
+Optimization,8,3,3,0.0011836599563728656,16,"Optimization, matrices & solvers"
+Ordens_Ritter,5,2,1,0.00045439257131035495,6,"Functions, arguments & variables"
+Oscar_Smith,1,79,1,0.009517014809469248,199,"Performance, arrays & multithreading"
+PToTheK,2,1,3,0.00025819267791890696,4,"Data, plotting & general methods"
+PZacchia,5,2,2,0.0003660285056030691,7,"Functions, arguments & variables"
+Pablo,1,1,0,0.00017250219825283905,1,"Performance, arrays & multithreading"
+Palli,6,57,0,0.005282330519498334,118,Language ecosystem & Python comparison
+ParadaCarleton,6,18,6,0.002123938828287593,36,Language ecosystem & Python comparison
+PaterPen,1,4,8,0.0004617377117479379,11,"Performance, arrays & multithreading"
+PatrickMcFarlane,5,2,9,0.00030399105363186933,3,"Functions, arguments & variables"
+Paul_Soderlind,2,6,0,0.00061622460526961,17,"Data, plotting & general methods"
+Paulo_Jabardo,1,1,0,0.00023916249930888613,6,"Performance, arrays & multithreading"
+PeX,2,3,13,0.0003464362078438176,5,"Data, plotting & general methods"
+Per,2,6,0,0.0007484753854180711,18,"Data, plotting & general methods"
+PeterSimon,1,9,4,0.0016378130894926265,42,"Performance, arrays & multithreading"
+PetrKryslUCSD,6,41,6,0.007280878628252775,124,Language ecosystem & Python comparison
+PharmCat,6,5,2,0.0006881283897097185,17,Language ecosystem & Python comparison
+Phil_Tomson,6,4,1,0.0012130163926372824,40,Language ecosystem & Python comparison
+Philip_Rhome,0,1,2,0.00021221114298433945,3,"Packages, registry & dependencies"
+Philippe_Maincon1,2,5,9,0.0004492337063133299,4,"Data, plotting & general methods"
+RDuarte,4,5,5,0.0012487204494584067,20,Errors & troubleshooting
+RMF,4,1,1,0.00029845918112652496,2,Errors & troubleshooting
+RaSi96,6,2,11,0.00033176794230232255,4,Language ecosystem & Python comparison
+Raf,0,18,6,0.002627913633018684,62,"Packages, registry & dependencies"
+RainerHeintzmann,1,2,0,0.0007436896603902707,13,"Performance, arrays & multithreading"
+Ralf_Dietrich,1,1,5,0.0004074014160700662,8,"Performance, arrays & multithreading"
+Ralph_Smith,3,7,4,0.0008610437973894604,20,GitHub issues & bug fixing
+Random_0826,2,2,2,0.00022367589019596436,2,"Data, plotting & general methods"
+Rasmus_Hoier,1,1,12,0.00024157944034749288,2,"Performance, arrays & multithreading"
+RaulDurand,2,3,9,0.0003170332094861052,8,"Data, plotting & general methods"
+RayleighLord,2,3,1,0.0003887174608248024,8,"Data, plotting & general methods"
+Raymond,8,4,2,0.0005007831616237812,7,"Optimization, matrices & solvers"
+ReWoP,1,5,8,0.0005648002859690562,9,"Performance, arrays & multithreading"
+Red-Portal,6,4,9,0.0005629872964866369,6,Language ecosystem & Python comparison
+Rex_Wang,0,2,2,0.00029035305615845503,6,"Packages, registry & dependencies"
+Reza_AO,8,7,1,0.0007742763523755049,5,"Optimization, matrices & solvers"
+Rezair,1,2,1,0.00048188536181753094,3,"Performance, arrays & multithreading"
+RobertGregg,2,4,7,0.00042195244348793655,11,"Data, plotting & general methods"
+Roger-luo,7,5,6,0.0008707166797021205,15,"Tools, REPL & development environment"
+RomainPct,2,4,11,0.00035303337894838547,7,"Data, plotting & general methods"
+Ronan_Gautier,1,1,2,0.0003235567211422567,5,"Performance, arrays & multithreading"
+Ronis_BR,2,5,8,0.001004952165846873,22,"Data, plotting & general methods"
+Ross_Boylan,9,3,0,0.0004566249362564814,12,"Types, dispatch & type stability"
+RoyiAvital,1,9,0,0.0009203075084065035,22,"Performance, arrays & multithreading"
+Rui_Martins,8,2,1,0.00019206286574805973,1,"Optimization, matrices & solvers"
+SDA,2,1,5,0.0002232020193604023,5,"Data, plotting & general methods"
+SSF,2,2,7,0.00041798145826995914,2,"Data, plotting & general methods"
+Saba_ghasemi,8,6,3,0.0006082592407174596,6,"Optimization, matrices & solvers"
+Sahil_Khan,4,8,1,0.002170927488631775,28,Errors & troubleshooting
+Salmon,1,25,8,0.0023999868327761196,51,"Performance, arrays & multithreading"
+Sandjan,6,3,0,0.0005304183422175377,17,Language ecosystem & Python comparison
+Sandy45,2,3,2,0.0005762141685681648,11,"Data, plotting & general methods"
+SebastianCallh,6,4,1,0.00042023188573007877,4,Language ecosystem & Python comparison
+SebastianM-C,0,1,1,0.00017706759059486814,2,"Packages, registry & dependencies"
+Seif_Shebl,1,4,0,0.0003420217764916013,11,"Performance, arrays & multithreading"
+Selly_Shivute,4,2,2,0.00030075922983190497,5,Errors & troubleshooting
+Sergey_Novak,2,15,4,0.0023124179021866047,24,"Data, plotting & general methods"
+Sevi,2,17,2,0.002620813992880636,42,"Data, plotting & general methods"
+Sh_166,4,1,0,0.00025316794550425166,7,Errors & troubleshooting
+Shayan,8,7,3,0.0009857338865352067,12,"Optimization, matrices & solvers"
+Shuvomoy_Das_Gupta,8,2,3,0.0003003810299781148,2,"Optimization, matrices & solvers"
+Sokar,0,1,8,0.0002362500593242328,5,"Packages, registry & dependencies"
+Soldalma,0,2,5,0.00044167625481273824,9,"Packages, registry & dependencies"
+Sorooshsa,8,3,3,0.0002984832579662669,1,"Optimization, matrices & solvers"
+Sourish,4,2,8,0.00024393389524017135,1,Errors & troubleshooting
+Ssz990220,7,3,2,0.00030410861039848386,2,"Tools, REPL & development environment"
+Stalz,5,3,7,0.0003287688503901872,7,"Functions, arguments & variables"
+StatisticalMouse,2,2,14,0.0003172268144525237,5,"Data, plotting & general methods"
+StefanKarpinski,6,19,0,0.0030280319437324937,79,Language ecosystem & Python comparison
+SteffenPL,2,12,9,0.0025727661772007968,60,"Data, plotting & general methods"
+Stephen1959,2,2,2,0.00017663336083531222,3,"Data, plotting & general methods"
+Stephen_Vavasis,2,2,9,0.00015443955196000565,2,"Data, plotting & general methods"
+SteveRez,7,2,2,0.00016161942349461194,3,"Tools, REPL & development environment"
+StevenSiew,6,5,13,0.0006074902563956905,17,Language ecosystem & Python comparison
+StevenWhitaker,2,2,0,0.00034593174301701234,8,"Data, plotting & general methods"
+Stuart_Rogers,8,6,3,0.0007038747808441342,3,"Optimization, matrices & solvers"
+Students,0,1,8,0.00038510462046912307,8,"Packages, registry & dependencies"
+Sudipta_Chakraborty,1,5,8,0.0005666801467414872,6,"Performance, arrays & multithreading"
+Sukera,9,59,0,0.007299522580352637,119,"Types, dispatch & type stability"
+Sunshine,2,2,2,0.0003453619292498485,7,"Data, plotting & general methods"
+TI36XPro,2,4,6,0.0010613623956481568,36,"Data, plotting & general methods"
+TKBlarg,8,4,4,0.0002797838150199563,2,"Optimization, matrices & solvers"
+TS-CUBED,1,3,8,0.000457757837525569,12,"Performance, arrays & multithreading"
+TSGut,3,3,3,0.0005053480302751221,1,GitHub issues & bug fixing
+Taaitaaiger,3,1,7,0.00022233598891068234,4,GitHub issues & bug fixing
+Tamas_Papp,6,25,6,0.002866028499095873,75,Language ecosystem & Python comparison
+Tarny_GG_Channie,6,11,0,0.0014919493092329095,45,Language ecosystem & Python comparison
+Teerthal,5,1,4,0.0004700221099090781,2,"Functions, arguments & variables"
+Tetane,0,1,0,0.0002227477798616837,4,"Packages, registry & dependencies"
+TheCedarPrince,6,23,5,0.003150461832691935,77,Language ecosystem & Python comparison
+TheLateKronos,6,14,10,0.0015654997064439907,36,Language ecosystem & Python comparison
+The_Mastermage,2,2,0,0.0001706551731954125,2,"Data, plotting & general methods"
+Thiago-Simoes,6,2,9,0.00022544958019630887,3,Language ecosystem & Python comparison
+Tomas_Grigera,1,2,0,0.000267240205026683,7,"Performance, arrays & multithreading"
+Tomas_Pevny,6,8,11,0.0010665214768742766,26,Language ecosystem & Python comparison
+Tommy_Fischer,2,1,1,0.0002432560126791431,3,"Data, plotting & general methods"
+Torkel,6,1,1,0.0006116448365245796,21,Language ecosystem & Python comparison
+ToucheSir,6,48,11,0.0055602135141858645,97,Language ecosystem & Python comparison
+VPBML,4,1,3,0.0003227652583179798,2,Errors & troubleshooting
+Vaibhavdixit02,8,6,1,0.0008904300407395076,14,"Optimization, matrices & solvers"
+Vasily_Pisarev,9,3,7,0.00032598071091118866,6,"Types, dispatch & type stability"
+Veenty,1,3,7,0.00041566116173103325,12,"Performance, arrays & multithreading"
+VictorEijkhout,7,4,8,0.0005470844419017272,10,"Tools, REPL & development environment"
+Vidianos,0,4,11,0.00030251125876097195,3,"Packages, registry & dependencies"
+VivMendes,7,3,5,0.0003213025426136239,8,"Tools, REPL & development environment"
+Whyborn,2,2,2,0.0002235517270325398,3,"Data, plotting & general methods"
+WillHWThompson,0,1,8,0.00020059330069238743,3,"Packages, registry & dependencies"
+William1688,7,2,7,0.00018534713912440778,2,"Tools, REPL & development environment"
+Woodmouth,2,2,10,0.0002979200268438218,3,"Data, plotting & general methods"
+WuSiren,6,9,9,0.0018650044804561978,39,Language ecosystem & Python comparison
+X_Chen,1,1,6,0.00021149397821816128,5,"Performance, arrays & multithreading"
+Xuekui_wang,7,2,11,0.0003653085834658877,3,"Tools, REPL & development environment"
+Yanjj1,2,1,13,0.00019772976395158014,4,"Data, plotting & general methods"
+Yao_Vang,4,2,9,0.00037438021889306736,5,Errors & troubleshooting
+YiboXia,2,4,0,0.0007666045126611694,10,"Data, plotting & general methods"
+Yining_Wang,0,1,2,0.00021689859629530703,2,"Packages, registry & dependencies"
+Yuri_Masakazu_Mizusa,4,1,3,0.00020759351772512831,1,Errors & troubleshooting
+Zach_Christensen,6,17,6,0.0014555714288193781,30,Language ecosystem & Python comparison
+Zentrik,1,4,0,0.0005854573585011496,12,"Performance, arrays & multithreading"
+Zerosum,1,2,7,0.0007930358809357239,20,"Performance, arrays & multithreading"
+Zweta_Fuze,2,4,7,0.00024006379420534984,4,"Data, plotting & general methods"
+a_lasko,8,3,1,0.00018876999589341418,1,"Optimization, matrices & solvers"
+aafsar,2,2,8,0.00038676611123081983,7,"Data, plotting & general methods"
+aasdelat,1,2,7,0.00036432670674811624,2,"Performance, arrays & multithreading"
+abelsiqueira,8,5,3,0.0005580013857670488,11,"Optimization, matrices & solvers"
+ablaom,6,6,6,0.0014398152951891614,25,Language ecosystem & Python comparison
+abraunst,2,2,2,0.0001837957261861575,4,"Data, plotting & general methods"
+abulak,8,4,0,0.0005400565808653312,11,"Optimization, matrices & solvers"
+ademonts,1,2,13,0.00022554970699658816,6,"Performance, arrays & multithreading"
+adienes,6,35,0,0.0026923817627121666,69,Language ecosystem & Python comparison
+agoodm,1,8,5,0.0008254955435998861,7,"Performance, arrays & multithreading"
+ahmad88,2,2,2,0.0005560739522808709,14,"Data, plotting & general methods"
+airpmb,2,5,5,0.0008654057464973436,20,"Data, plotting & general methods"
+ajd,2,2,9,0.00021057323199830068,3,"Data, plotting & general methods"
+ak47,2,2,1,0.0002997632003829884,2,"Data, plotting & general methods"
+akshdfyehd,2,2,2,0.00029716360179270684,4,"Data, plotting & general methods"
+albertomercurio,1,5,7,0.000642119490542306,15,"Performance, arrays & multithreading"
+albertpod,3,2,13,0.0002798542566969922,4,GitHub issues & bug fixing
+albheim,7,38,10,0.0034477512772179927,75,"Tools, REPL & development environment"
+alemelis,6,4,2,0.0006094287830419624,6,Language ecosystem & Python comparison
+alex-s-gardner,6,5,0,0.001234929857496935,33,Language ecosystem & Python comparison
+alfaromartino,1,7,0,0.0008811557449356537,16,"Performance, arrays & multithreading"
+algunion,6,13,9,0.0015490815349498022,36,Language ecosystem & Python comparison
+amansawhney,6,2,6,0.00020154606850840897,4,Language ecosystem & Python comparison
+amca01,2,2,5,0.0002718420296187446,5,"Data, plotting & general methods"
+amrods,1,1,8,0.00017098486430601787,3,"Performance, arrays & multithreading"
+andrew-saydjari,1,3,4,0.00032067230999684453,6,"Performance, arrays & multithreading"
+andrewkhardy,1,2,7,0.00036882313761841916,7,"Performance, arrays & multithreading"
+andrey2185,2,4,4,0.0005523656699574075,10,"Data, plotting & general methods"
+andreyz4k,1,3,1,0.00022896911026246732,2,"Performance, arrays & multithreading"
+anh,4,2,1,0.00024774056876954403,2,Errors & troubleshooting
+anon28281882,6,2,8,0.0002106451087751043,3,Language ecosystem & Python comparison
+anon56330260,9,5,5,0.0006625371876748323,11,"Types, dispatch & type stability"
+anon98050359,2,4,0,0.0005768241964516298,11,"Data, plotting & general methods"
+antoine-levitt,8,10,3,0.000580896535087568,10,"Optimization, matrices & solvers"
+aplavin,0,51,6,0.007091634226932375,133,"Packages, registry & dependencies"
+apo383,8,2,1,0.00021632258727860156,4,"Optimization, matrices & solvers"
+aquarelleX332,2,5,7,0.0005673766918778812,8,"Data, plotting & general methods"
+aramirezreyes,2,10,4,0.0017061976397457425,40,"Data, plotting & general methods"
+araujoms,2,1,3,0.00027191153297943246,3,"Data, plotting & general methods"
+arch.d.robison,1,1,0,0.00018614782228630763,5,"Performance, arrays & multithreading"
+ardex2000,2,2,2,0.00017468508506858022,2,"Data, plotting & general methods"
+arinbasu,7,4,10,0.00028112511607376623,3,"Tools, REPL & development environment"
+arinbasu1,2,1,2,0.0002245866531614908,3,"Data, plotting & general methods"
+armel3,4,2,4,0.0002888942844256318,3,Errors & troubleshooting
+arnold-c,3,1,1,0.00027752983293829656,2,GitHub issues & bug fixing
+asinghvi17,2,6,4,0.0006906527055938202,15,"Data, plotting & general methods"
+astrobc1,0,2,1,0.0003458778046152497,5,"Packages, registry & dependencies"
+austin-putz,6,11,2,0.0015494590660149396,28,Language ecosystem & Python comparison
+aviatesk,5,3,0,0.0003164587719111143,6,"Functions, arguments & variables"
+avikpal,6,3,1,0.000517283003171308,8,Language ecosystem & Python comparison
+awasserman,7,3,5,0.0003393850986782449,9,"Tools, REPL & development environment"
+baggepinnen,8,39,10,0.004571030018023075,81,"Optimization, matrices & solvers"
+baizhan,1,2,4,0.00047778293978798355,10,"Performance, arrays & multithreading"
+barucden,2,16,4,0.0017871523470235733,46,"Data, plotting & general methods"
+bbejanov,2,3,3,0.0002534053463478089,7,"Data, plotting & general methods"
+benninkrs,6,2,0,0.00017003733610484813,2,Language ecosystem & Python comparison
+benz0li,7,3,5,0.00019492495125166144,3,"Tools, REPL & development environment"
+bernhard,7,5,6,0.00032530861248169536,5,"Tools, REPL & development environment"
+bertschi,2,14,12,0.002211990119680191,56,"Data, plotting & general methods"
+bertulli,2,8,10,0.0012790545928228906,21,"Data, plotting & general methods"
+bgroenks,9,3,2,0.0002044025603566656,3,"Types, dispatch & type stability"
+bilderbuchi,0,6,0,0.0006813853998883706,22,"Packages, registry & dependencies"
+bjarthur,2,2,5,0.0003862325669002812,10,"Data, plotting & general methods"
+bkamins,2,48,2,0.003970017328932683,72,"Data, plotting & general methods"
+blackeneth,6,4,6,0.00040930120953035746,14,Language ecosystem & Python comparison
+blegat,8,9,3,0.000579524342072783,9,"Optimization, matrices & solvers"
+blob,3,2,3,0.00025162346741733463,5,GitHub issues & bug fixing
+bmit,5,1,0,0.0001944498660278981,3,"Functions, arguments & variables"
+bobcassels,2,2,0,0.00023212636505405765,4,"Data, plotting & general methods"
+br0wnelvis,0,1,10,0.00025521202450704006,5,"Packages, registry & dependencies"
+braamvandyk,7,2,7,0.00024414088801747477,5,"Tools, REPL & development environment"
+bremez,1,2,0,0.0002885501177383049,6,"Performance, arrays & multithreading"
+brianguenter,2,3,10,0.00041863228280230376,8,"Data, plotting & general methods"
+brombo,6,1,4,0.0002824176902229919,8,Language ecosystem & Python comparison
+bryaan,0,2,0,0.00043742801221251676,8,"Packages, registry & dependencies"
+bvanderbeek,9,2,5,0.00021743778989718747,4,"Types, dispatch & type stability"
+bvdmitri,4,2,13,0.0003555084729393983,3,Errors & troubleshooting
+c42f,3,3,0,0.0003772838346683905,8,GitHub issues & bug fixing
+cadaverous,2,5,9,0.0005277032424608115,8,"Data, plotting & general methods"
+cadojo,6,2,6,0.000234191174774723,6,Language ecosystem & Python comparison
+caleb-allen,7,7,6,0.0007798240835119399,18,"Tools, REPL & development environment"
+camilogarciabotero,0,3,2,0.0004155588980697848,7,"Packages, registry & dependencies"
+carstenbauer,1,25,12,0.002288703865674056,50,"Performance, arrays & multithreading"
+ccoffrin,8,4,3,0.0005459536230811347,10,"Optimization, matrices & solvers"
+cdawg,5,1,7,0.0002544835196435419,5,"Functions, arguments & variables"
+cgeoga,5,3,0,0.00044966454576687994,12,"Functions, arguments & variables"
+cgois,1,3,0,0.0003288813178169389,5,"Performance, arrays & multithreading"
+chadagreene,7,3,4,0.0006964550586201646,19,"Tools, REPL & development environment"
+chengchingwen,1,5,11,0.0006185581212094526,6,"Performance, arrays & multithreading"
+chiraganand,0,2,3,0.00041441485699483333,7,"Packages, registry & dependencies"
+chris-b1,2,3,6,0.0003341037666413232,6,"Data, plotting & general methods"
+cirobr,3,2,11,0.00046995621142582704,7,GitHub issues & bug fixing
+cjdoris,0,8,0,0.001623794314313358,36,"Packages, registry & dependencies"
+cmarcotte,2,2,4,0.0003203904894219098,7,"Data, plotting & general methods"
+cmichelenstrofer,1,1,0,0.00019846872260658195,6,"Performance, arrays & multithreading"
+compleat,6,11,2,0.0012146324316785174,23,Language ecosystem & Python comparison
+contradict,2,20,1,0.002489600499433333,46,"Data, plotting & general methods"
+cormullion,0,18,9,0.0031984953948413987,67,"Packages, registry & dependencies"
+cortner,8,2,11,0.00032874361879043224,8,"Optimization, matrices & solvers"
+cpfiffer,2,1,3,0.0004131354807887963,6,"Data, plotting & general methods"
+croberts,0,1,7,0.00024668509981265154,7,"Packages, registry & dependencies"
+cscherrer,6,2,5,0.0001995963922162127,5,Language ecosystem & Python comparison
+cserteGT3,2,5,11,0.0002443904632736977,7,"Data, plotting & general methods"
+cstjean,2,6,5,0.0007464556340894985,24,"Data, plotting & general methods"
+ctkelley,7,4,9,0.0003303590681700096,8,"Tools, REPL & development environment"
+ctrekker,7,3,6,0.0001958732926559938,5,"Tools, REPL & development environment"
+curious,0,1,0,0.0002100161271064,4,"Packages, registry & dependencies"
+cvanaret,8,13,3,0.0009630913886995419,16,"Optimization, matrices & solvers"
+danicaratelli,1,1,6,0.00023666553410401817,7,"Performance, arrays & multithreading"
+danielw2904,8,2,1,0.00034586444456980884,4,"Optimization, matrices & solvers"
+danielwe,1,7,0,0.0006021005908217217,15,"Performance, arrays & multithreading"
+dave.f.kleinschmidt,2,3,2,0.000362119617772069,7,"Data, plotting & general methods"
+davidanthoff,7,10,5,0.001144248994965652,30,"Tools, REPL & development environment"
+davidbp,2,3,6,0.00023114960769677367,5,"Data, plotting & general methods"
+davide,5,1,4,0.00020743310089539805,5,"Functions, arguments & variables"
+dawbarton,0,2,9,0.000252278850307539,4,"Packages, registry & dependencies"
+dazhwu,8,3,8,0.00044065339260111237,10,"Optimization, matrices & solvers"
+dchang10,1,2,11,0.0002960295440921966,2,"Performance, arrays & multithreading"
+de-souza,8,2,12,0.0004219183160825097,2,"Optimization, matrices & solvers"
+devel-chm,2,11,2,0.0007908942093836799,15,"Data, plotting & general methods"
+dfb1002,8,4,7,0.00032021045454619184,3,"Optimization, matrices & solvers"
+dgagnon,6,7,3,0.000886953438287294,20,Language ecosystem & Python comparison
+digital_carver,0,1,4,0.00016412748102897893,3,"Packages, registry & dependencies"
+dilumaluthge,7,2,4,0.0002853138788065619,9,"Tools, REPL & development environment"
+disberd,7,10,0,0.001014712658548975,23,"Tools, REPL & development environment"
+ditfurth,2,3,8,0.00046123028046392024,9,"Data, plotting & general methods"
+diversable,7,4,6,0.0004839500101801886,6,"Tools, REPL & development environment"
+divon,1,4,5,0.0005926041865980583,12,"Performance, arrays & multithreading"
+djvanderlaan,7,1,5,0.0002026526833458175,4,"Tools, REPL & development environment"
+dkzwart,0,1,4,0.00033197725420628483,4,"Packages, registry & dependencies"
+dlakelan,2,11,10,0.0012963512268509944,28,"Data, plotting & general methods"
+dlfivefifty,8,4,7,0.0005150233325933442,12,"Optimization, matrices & solvers"
+dmbates,7,6,2,0.0006793307852349749,19,"Tools, REPL & development environment"
+dmetivie,8,2,13,0.0005190933492039344,14,"Optimization, matrices & solvers"
+dmjalal90,2,1,1,0.0003608563028354946,4,"Data, plotting & general methods"
+dmmpie,1,2,0,0.0003563905015516417,4,"Performance, arrays & multithreading"
+dmtrung14,2,2,7,0.00026680603617923264,4,"Data, plotting & general methods"
+dpo,8,6,3,0.00044430775628539814,7,"Optimization, matrices & solvers"
+dylanxyz,2,3,5,0.00044144893576396853,12,"Data, plotting & general methods"
+e3c6,0,9,0,0.0016814973517303928,45,"Packages, registry & dependencies"
+ederag,0,3,0,0.0004098403276554788,8,"Packages, registry & dependencies"
+ejmeitz,1,6,0,0.0009846483132779377,13,"Performance, arrays & multithreading"
+ellocco,2,8,4,0.002005200640388158,34,"Data, plotting & general methods"
+elvispy,5,1,4,0.00021882967375484673,3,"Functions, arguments & variables"
+empet,2,38,4,0.0031987121568117,60,"Data, plotting & general methods"
+ericphanson,6,6,6,0.001169933415455856,34,Language ecosystem & Python comparison
+erlebach,6,9,1,0.003151328280409673,53,Language ecosystem & Python comparison
+essenciary,0,2,13,0.0007176698544657068,23,"Packages, registry & dependencies"
+etienne_dg,9,2,9,0.00017023663153443837,3,"Types, dispatch & type stability"
+evan-wehi,3,2,5,0.00029605442573265824,7,GitHub issues & bug fixing
+evetion,0,4,6,0.00027630636378730473,6,"Packages, registry & dependencies"
+f.ij,1,5,9,0.00054942503723648,12,"Performance, arrays & multithreading"
+fabiangans,1,1,6,0.00023518794742345483,5,"Performance, arrays & multithreading"
+fastwave,8,4,3,0.0002500759553594169,4,"Optimization, matrices & solvers"
+fatteneder,2,25,4,0.002858338928420854,69,"Data, plotting & general methods"
+favba,7,2,1,0.00019292861682584917,4,"Tools, REPL & development environment"
+fbanning,2,3,9,0.0005816758363182624,9,"Data, plotting & general methods"
+fda-tome,6,3,7,0.0004946436262880207,7,Language ecosystem & Python comparison
+fdekerme,1,1,0,0.0006686455190867563,16,"Performance, arrays & multithreading"
+feanor12,1,2,0,0.00036420315409363863,5,"Performance, arrays & multithreading"
+fedoroff,1,2,5,0.0003975608923768041,10,"Performance, arrays & multithreading"
+fer2tdt,7,4,8,0.0003158906715778822,7,"Tools, REPL & development environment"
+fergu,1,2,4,0.00024927853699016736,6,"Performance, arrays & multithreading"
+ffevotte,7,12,6,0.001908368961817827,47,"Tools, REPL & development environment"
+ffreyer,2,5,4,0.0004983407374381727,13,"Data, plotting & general methods"
+fft,1,3,8,0.00044911709272923354,6,"Performance, arrays & multithreading"
+fgerick,8,2,7,0.00021057422846280273,4,"Optimization, matrices & solvers"
+filchristou,2,10,5,0.001838611706902978,43,"Data, plotting & general methods"
+fingolfin,0,1,2,0.00025820049184007663,3,"Packages, registry & dependencies"
+fmvin,6,2,6,0.00019528661132960537,5,Language ecosystem & Python comparison
+fnin,1,1,11,0.00024974567075750884,2,"Performance, arrays & multithreading"
+fonsp,6,4,5,0.001240713820978144,35,Language ecosystem & Python comparison
+fortunewalla,7,3,5,0.00017932828313963059,2,"Tools, REPL & development environment"
+fph,2,5,7,0.0008064608136322587,23,"Data, plotting & general methods"
+franckgaga,2,2,9,0.00035532467459862925,4,"Data, plotting & general methods"
+frankd,7,2,8,0.0002824844210777901,3,"Tools, REPL & development environment"
+fredrikekre,2,12,8,0.002123288790690785,52,"Data, plotting & general methods"
+frylock,6,16,0,0.002670427487519619,61,Language ecosystem & Python comparison
+fusion809,2,2,2,0.0001616018370391674,2,"Data, plotting & general methods"
+g-gundam,1,1,13,0.0001952253315274126,3,"Performance, arrays & multithreading"
+g2g,2,12,4,0.000965640720502451,20,"Data, plotting & general methods"
+garrek,2,4,4,0.0003990305951110073,7,"Data, plotting & general methods"
+gbaraldi,6,4,0,0.000636589952976366,23,Language ecosystem & Python comparison
+gdalle,2,61,9,0.01308008824695003,227,"Data, plotting & general methods"
+geo1093,2,1,3,0.0004124821375462066,7,"Data, plotting & general methods"
+ggggggggg,2,1,2,0.00042699524250290334,9,"Data, plotting & general methods"
+giordano,7,40,8,0.006877620166654976,127,"Tools, REPL & development environment"
+gitboy16,6,5,6,0.001486378279883053,36,Language ecosystem & Python comparison
+gnicolosi,2,1,10,0.0002578922534204678,5,"Data, plotting & general methods"
+goedman,7,4,9,0.0002558907263846299,2,"Tools, REPL & development environment"
+goerch,1,4,0,0.000350365562636815,9,"Performance, arrays & multithreading"
+goerz,0,11,8,0.0017421186832734534,46,"Packages, registry & dependencies"
+goretkin,4,1,13,0.00023137394897891408,3,Errors & troubleshooting
+graphitical,2,1,3,0.00021849192848102028,3,"Data, plotting & general methods"
+greatpet,2,5,8,0.0006806440882732273,25,"Data, plotting & general methods"
+greivin,1,1,12,0.0003350773366663407,7,"Performance, arrays & multithreading"
+gtgt,2,1,0,0.0002139046007726201,6,"Data, plotting & general methods"
+gucken,2,2,7,0.00018274087162794907,4,"Data, plotting & general methods"
+gustaphe,2,17,2,0.0013879693838427234,31,"Data, plotting & general methods"
+gvdeynde,2,1,4,0.00041852029614890875,6,"Data, plotting & general methods"
+gxyau,2,4,9,0.0005734392050677268,9,"Data, plotting & general methods"
+gzagatti,8,3,4,0.00020924219966672735,2,"Optimization, matrices & solvers"
+haberdashPI,5,4,0,0.0003302724699881511,5,"Functions, arguments & variables"
+halejulia,0,1,4,0.0003923363763361961,5,"Packages, registry & dependencies"
+heliosdrm,5,7,0,0.0006383563016678746,19,"Functions, arguments & variables"
+hellemo,6,2,2,0.00026597678310253455,4,Language ecosystem & Python comparison
+heltonmc,1,3,7,0.0004600478529631609,11,"Performance, arrays & multithreading"
+hendri54,2,11,4,0.0019463243453917678,37,"Data, plotting & general methods"
+henry2004y,9,2,5,0.00046001691983490453,9,"Types, dispatch & type stability"
+hexaeder,2,3,12,0.0006810221600071023,15,"Data, plotting & general methods"
+hhaensel,4,4,13,0.0005719668951785241,6,Errors & troubleshooting
+horvetz,2,1,7,0.0002319337059207598,3,"Data, plotting & general methods"
+hsgg,1,2,0,0.00021118420306070004,4,"Performance, arrays & multithreading"
+huiyuxie,1,1,11,0.0002758955510280901,1,"Performance, arrays & multithreading"
+hungpham3112,2,2,2,0.0005404239126691527,10,"Data, plotting & general methods"
+i9e1,2,1,5,0.00013818295298000447,3,"Data, plotting & general methods"
+iamcomcy,6,2,11,0.0001644950488895695,3,Language ecosystem & Python comparison
+ianroddis,2,1,7,0.0001774755105570596,2,"Data, plotting & general methods"
+ianshmean,6,2,5,0.0002720937527112306,6,Language ecosystem & Python comparison
+ilanggear,2,2,2,0.0002775684393443163,6,"Data, plotting & general methods"
+indymnv,6,2,2,0.000238821776293871,7,Language ecosystem & Python comparison
+isaacsas,8,17,1,0.0016585019082253761,15,"Optimization, matrices & solvers"
+iskyd,2,1,6,0.00025191707187895845,6,"Data, plotting & general methods"
+j-fu,7,11,6,0.0012556927424786377,36,"Tools, REPL & development environment"
+j_verzani,2,12,2,0.0011138563111988773,16,"Data, plotting & general methods"
+jacob-roth,2,5,3,0.0008573709474963547,7,"Data, plotting & general methods"
+jacobusmmsmit,6,10,9,0.0014014398033944122,44,Language ecosystem & Python comparison
+jacobxk,2,1,5,0.0002231603488153434,3,"Data, plotting & general methods"
+jacques1,8,3,13,0.00021533188595914776,4,"Optimization, matrices & solvers"
+jakobnissen,1,7,6,0.0014896307818868123,41,"Performance, arrays & multithreading"
+jameson,6,4,5,0.000733230618252991,14,Language ecosystem & Python comparison
+jar1,2,26,0,0.004563217356607832,101,"Data, plotting & general methods"
+jarroyoe,4,4,1,0.0004274408770255327,9,Errors & troubleshooting
+jbrea,2,4,6,0.000774178413912064,14,"Data, plotting & general methods"
+jbytecode,8,4,14,0.0003959459026640149,11,"Optimization, matrices & solvers"
+jcbritobr,2,8,2,0.0011710796019300607,21,"Data, plotting & general methods"
+jd-foster,2,26,3,0.003370262161899937,68,"Data, plotting & general methods"
+jdad,7,3,5,0.00034800808768565856,11,"Tools, REPL & development environment"
+jdossgollin,6,2,5,0.00046840019757066274,10,Language ecosystem & Python comparison
+jebej,0,3,2,0.0004112000215186384,11,"Packages, registry & dependencies"
+jeremiedb,2,3,11,0.00043096000822338755,10,"Data, plotting & general methods"
+jewh,2,3,4,0.00023117994953300886,2,"Data, plotting & general methods"
+jgreener64,6,3,6,0.0003144493302760721,7,Language ecosystem & Python comparison
+jheinen,2,7,10,0.0006398473482367311,9,"Data, plotting & general methods"
+jianqixi,1,4,9,0.0008958997384302889,15,"Performance, arrays & multithreading"
+jibe,1,2,8,0.00026069837437158307,3,"Performance, arrays & multithreading"
+jinfreedom,2,1,0,0.0004950232879465787,11,"Data, plotting & general methods"
+jipolanco,2,4,7,0.00035934222328690233,4,"Data, plotting & general methods"
+jishnub,2,16,8,0.004486245264773871,102,"Data, plotting & general methods"
+jlapeyre,6,23,9,0.0017326081981373248,44,Language ecosystem & Python comparison
+jlbosse,9,1,7,0.00021928489114566733,4,"Types, dispatch & type stability"
+jlchan,9,2,12,0.0003525038077945672,6,"Types, dispatch & type stability"
+jling,2,40,0,0.007899141857675786,166,"Data, plotting & general methods"
+jlperla,7,5,6,0.00055038189965817,15,"Tools, REPL & development environment"
+jmair,1,29,8,0.0032702691360030553,71,"Performance, arrays & multithreading"
+jman87,6,2,7,0.00027966878898438873,2,Language ecosystem & Python comparison
+jmcastro2109,3,1,3,0.00020759351772512831,1,GitHub issues & bug fixing
+joa-quim,2,32,5,0.004344988185439681,77,"Data, plotting & general methods"
+joaquimg,8,3,3,0.0003303503813533015,6,"Optimization, matrices & solvers"
+joeldahne,2,1,7,0.00017915815096380304,2,"Data, plotting & general methods"
+johannesnauta,1,3,1,0.0008868246571370268,10,"Performance, arrays & multithreading"
+johnb,8,4,1,0.0007850019043713918,5,"Optimization, matrices & solvers"
+johnbb,2,2,2,0.00022677662314985408,4,"Data, plotting & general methods"
+johnh,7,19,6,0.0017142306088742325,39,"Tools, REPL & development environment"
+johnmyleswhite,6,14,2,0.0015980717516915818,43,Language ecosystem & Python comparison
+jonassoleil,8,3,7,0.00025317579264817996,4,"Optimization, matrices & solvers"
+jonathanBieler,0,3,13,0.00045148699124929664,12,"Packages, registry & dependencies"
+jondea,7,2,8,0.00020203027076779926,5,"Tools, REPL & development environment"
+jonlym,3,1,5,0.0002533678598634175,4,GitHub issues & bug fixing
+jonniedie,0,1,0,0.00032838068029170613,8,"Packages, registry & dependencies"
+josemanuel22,3,1,9,0.0004345415372823932,8,GitHub issues & bug fixing
+joshday,0,2,11,0.0005029190881223281,10,"Packages, registry & dependencies"
+josuagrw,2,2,6,0.00041600395283735624,9,"Data, plotting & general methods"
+jpsamaroo,6,10,11,0.0009594056064087296,23,Language ecosystem & Python comparison
+jsjie,0,2,5,0.0002705705666949848,5,"Packages, registry & dependencies"
+jt1,6,2,1,0.000375932740262928,14,Language ecosystem & Python comparison
+jules,2,82,4,0.008044292495195036,143,"Data, plotting & general methods"
+juliohm,2,17,6,0.0032149512966719936,60,"Data, plotting & general methods"
+jw3126,7,3,0,0.0007769373534336733,19,"Tools, REPL & development environment"
+jwahlstrand,7,3,11,0.00024300836172689387,1,"Tools, REPL & development environment"
+k.kirshin123,1,2,4,0.00036111332867217035,5,"Performance, arrays & multithreading"
+kaido975,8,2,1,0.0002323308518762728,1,"Optimization, matrices & solvers"
+kdheepak,3,2,0,0.0002320425390002519,3,GitHub issues & bug fixing
+kellertuer,8,51,3,0.005959860072192576,92,"Optimization, matrices & solvers"
+kevbonham,6,14,13,0.0011503681999101012,33,Language ecosystem & Python comparison
+kevinqiao,8,5,3,0.0006560194959157954,4,"Optimization, matrices & solvers"
+kimuh,2,1,10,0.0001859543943051359,4,"Data, plotting & general methods"
+klacru,2,3,2,0.00029401968741135003,5,"Data, plotting & general methods"
+klwlevy,2,2,3,0.00034402967768291806,8,"Data, plotting & general methods"
+kobusherbst,7,4,14,0.00042599690337165433,4,"Tools, REPL & development environment"
+koehlerson,2,2,12,0.00022405264914051275,4,"Data, plotting & general methods"
+kristoffer.carlsson,0,15,5,0.0024430529446097895,58,"Packages, registry & dependencies"
+laborg,3,2,4,0.00027809191765294187,8,GitHub issues & bug fixing
+lara,8,2,3,0.0003342921854166684,3,"Optimization, matrices & solvers"
+lateo,0,3,6,0.000491635420428528,6,"Packages, registry & dependencies"
+lazarusA,2,8,4,0.0008669472827599142,17,"Data, plotting & general methods"
+lazzarello,0,1,8,0.00018434652067550976,2,"Packages, registry & dependencies"
+le_ackerman,1,1,0,0.000254227752267428,5,"Performance, arrays & multithreading"
+lello,7,3,6,0.00020465871813335148,2,"Tools, REPL & development environment"
+lewis,7,5,5,0.0005508400786239973,11,"Tools, REPL & development environment"
+lgmendes,6,1,2,0.0002893336336020791,3,Language ecosystem & Python comparison
+liamfdoherty,2,5,2,0.0006882509901160025,16,"Data, plotting & general methods"
+liao2877104858,4,2,1,0.00028545761156309024,2,Errors & troubleshooting
+linwaytin,9,7,7,0.001666745399220352,26,"Types, dispatch & type stability"
+lionisxn,0,3,3,0.0004570297216476859,5,"Packages, registry & dependencies"
+liuyxpp,6,5,8,0.0007256090486918048,19,Language ecosystem & Python comparison
+lmiq,1,84,8,0.013917725558850357,252,"Performance, arrays & multithreading"
+lmshk,6,2,1,0.00023778682009635503,2,Language ecosystem & Python comparison
+lmtzx9h4qqnt,9,6,0,0.0009899389448651788,14,"Types, dispatch & type stability"
+logankilpatrick,6,4,12,0.00044514787508805184,11,Language ecosystem & Python comparison
+longemen3000,2,1,6,0.00039999656027150346,14,"Data, plotting & general methods"
+loonatick-src,9,2,11,0.0002547279211277094,7,"Types, dispatch & type stability"
+lostella,2,1,0,0.0001953027640673727,5,"Data, plotting & general methods"
+louisponet,2,8,13,0.0011110843982973725,14,"Data, plotting & general methods"
+lrnv,8,14,7,0.002670103458814157,55,"Optimization, matrices & solvers"
+lucifer1004,2,3,8,0.00033336889764393543,7,"Data, plotting & general methods"
+luraess,1,3,4,0.00033801244050835863,3,"Performance, arrays & multithreading"
+magister-ludi,7,4,10,0.0002273905425984952,4,"Tools, REPL & development environment"
+maleadt,1,28,11,0.004414251898538761,59,"Performance, arrays & multithreading"
+maltesie,0,1,13,0.00035850097427960327,5,"Packages, registry & dependencies"
+manu_han,1,6,0,0.0007434595945155517,17,"Performance, arrays & multithreading"
+marco_menarini,4,1,12,0.00024887418034877666,3,Errors & troubleshooting
+marcobonici,4,1,0,0.0001653293044622927,1,Errors & troubleshooting
+marcsgil,0,2,11,0.00043380184461776195,6,"Packages, registry & dependencies"
+marianoarnaiz,2,10,6,0.0022047867212271503,53,"Data, plotting & general methods"
+marius311,7,4,0,0.0008331450691890466,22,"Tools, REPL & development environment"
+mariusd,3,1,10,0.00026213808028550327,4,GitHub issues & bug fixing
+marllos,5,1,0,0.00022955901708987894,5,"Functions, arguments & variables"
+martin.auer,1,2,14,0.00023330096371242473,6,"Performance, arrays & multithreading"
+martin.d.maas,6,13,1,0.0010021959364872222,29,Language ecosystem & Python comparison
+martinmestre,2,6,7,0.0011153334383026308,13,"Data, plotting & general methods"
+mary,4,4,7,0.0008430499502850193,7,Errors & troubleshooting
+mateuszbaran,8,5,3,0.00046141539654255407,8,"Optimization, matrices & solvers"
+math4mad,2,5,10,0.00040592469262094833,13,"Data, plotting & general methods"
+math_opt,2,4,3,0.0006788107488830427,8,"Data, plotting & general methods"
+matnbo,2,1,5,0.0005672892806066107,9,"Data, plotting & general methods"
+matthias314,2,4,5,0.0005512682353261864,12,"Data, plotting & general methods"
+maxchendt,1,1,5,0.000401684860964143,12,"Performance, arrays & multithreading"
+maxfreu,2,1,0,0.00020771667478827673,2,"Data, plotting & general methods"
+mb96,5,2,0,0.00028078125746994214,6,"Functions, arguments & variables"
+mbauman,6,34,6,0.00320497684812176,81,Language ecosystem & Python comparison
+mbaz,6,10,10,0.0012304354024857563,37,Language ecosystem & Python comparison
+mbologna,2,1,1,0.0001829199576572889,2,"Data, plotting & general methods"
+mcabbott,1,17,11,0.002218997069367459,52,"Performance, arrays & multithreading"
+mchitre,6,2,6,0.00024067018977116586,2,Language ecosystem & Python comparison
+mcp,5,1,7,0.00019375944967536246,3,"Functions, arguments & variables"
+mcreel,2,3,3,0.0005152240877144983,12,"Data, plotting & general methods"
+mdogan,0,9,3,0.00138245874019108,17,"Packages, registry & dependencies"
+meet.saiya,4,3,0,0.0003677998994585488,5,Errors & troubleshooting
+melonedo,0,3,5,0.0004585530250411504,13,"Packages, registry & dependencies"
+merlin,2,4,13,0.00044741622407235546,8,"Data, plotting & general methods"
+mgkuhn,5,4,10,0.00034259467089844877,4,"Functions, arguments & variables"
+mhinsch,5,4,0,0.0005332393118653429,7,"Functions, arguments & variables"
+miguelraz,1,2,8,0.0003595508609251519,8,"Performance, arrays & multithreading"
+mihalybaci,6,8,6,0.0009234230941979224,23,Language ecosystem & Python comparison
+mike_k,8,5,3,0.0008672370531283659,17,"Optimization, matrices & solvers"
+mikel8,8,5,3,0.00033030578727224,3,"Optimization, matrices & solvers"
+mikkoku,1,3,7,0.00017507348633829874,3,"Performance, arrays & multithreading"
+mikmoore,1,61,0,0.005661396859553564,116,"Performance, arrays & multithreading"
+miles.lubin,5,2,9,0.0003419656579923082,4,"Functions, arguments & variables"
+minetest2048,1,1,8,0.00032278903315956204,10,"Performance, arrays & multithreading"
+mkborregaard,2,2,4,0.00019941549791378368,4,"Data, plotting & general methods"
+mkitti,7,67,5,0.012057581729619172,232,"Tools, REPL & development environment"
+mkoculak,7,7,6,0.0009868049935264308,21,"Tools, REPL & development environment"
+mleprovost,8,5,3,0.0005036888766568353,10,"Optimization, matrices & solvers"
+mm-crj,8,5,6,0.0005730351608158251,5,"Optimization, matrices & solvers"
+mmj,2,4,8,0.0005800421605578145,7,"Data, plotting & general methods"
+mmv,4,3,3,0.0012868468011480493,26,Errors & troubleshooting
+moble,2,8,5,0.0010936056680651285,25,"Data, plotting & general methods"
+mocalvao,7,5,4,0.0005057717585806393,11,"Tools, REPL & development environment"
+mohamed82008,8,13,9,0.00151603362395176,22,"Optimization, matrices & solvers"
+mortenpi,0,3,3,0.0004641916483361276,10,"Packages, registry & dependencies"
+mosby,8,3,3,0.0002757608229059823,1,"Optimization, matrices & solvers"
+moshi,2,2,2,0.00027598798652798257,6,"Data, plotting & general methods"
+mpirke,6,2,2,0.0002918586950441563,8,Language ecosystem & Python comparison
+mreichMPI-BGC,2,7,4,0.0010932664391776663,14,"Data, plotting & general methods"
+mrufsvold,6,27,0,0.0035801195186930678,89,Language ecosystem & Python comparison
+mst,4,3,2,0.0003483619319429462,6,Errors & troubleshooting
+mstewart,8,25,7,0.0013312388701567936,26,"Optimization, matrices & solvers"
+mtanneau,8,3,3,0.00027616987568209654,5,"Optimization, matrices & solvers"
+mthelm85,2,4,4,0.0006457040841845813,18,"Data, plotting & general methods"
+mwlidar,1,2,7,0.00032963470206634086,6,"Performance, arrays & multithreading"
+myersm0,0,1,10,0.00016210906945494057,3,"Packages, registry & dependencies"
+nandoconde,9,2,0,0.00040863162024810403,8,"Types, dispatch & type stability"
+navidcy,3,2,9,0.0001663906419199325,1,GitHub issues & bug fixing
+nchisholm,9,5,5,0.00043158758155272496,10,"Types, dispatch & type stability"
+ndinsmore,1,2,0,0.00031583676524301317,8,"Performance, arrays & multithreading"
+ndortega,3,1,13,0.000180298744239544,3,GitHub issues & bug fixing
+nebula,4,1,4,0.0002384728991920771,2,Errors & troubleshooting
+nethaji8,2,5,8,0.0008290931285674837,13,"Data, plotting & general methods"
+nilshg,2,83,2,0.011835735054078278,226,"Data, plotting & general methods"
+nirong,4,5,2,0.0006817988007286207,5,Errors & troubleshooting
+non-Jedi,2,3,0,0.0004508030609928734,11,"Data, plotting & general methods"
+nrontsis,2,4,12,0.0008007763528524471,19,"Data, plotting & general methods"
+nsajko,6,24,7,0.004325048075549633,92,Language ecosystem & Python comparison
+nsslh,0,1,4,0.00020027886117711258,3,"Packages, registry & dependencies"
+numberMX,1,1,6,0.00019796425597443985,4,"Performance, arrays & multithreading"
+nvenkov1,1,12,6,0.0010251788058484963,18,"Performance, arrays & multithreading"
+odow,8,194,3,0.01766617299955874,184,"Optimization, matrices & solvers"
+oheil,6,13,6,0.001511599658414028,31,Language ecosystem & Python comparison
+olynch,6,4,0,0.00044485352442583993,13,Language ecosystem & Python comparison
+onurcanbektas,2,5,1,0.000488843000952458,5,"Data, plotting & general methods"
+opiateblush,6,1,0,0.00022079127011729295,2,Language ecosystem & Python comparison
+ordep,1,3,0,0.000340942979784053,5,"Performance, arrays & multithreading"
+oschulz,0,3,11,0.0004643412386479928,6,"Packages, registry & dependencies"
+owiecc,2,2,0,0.0001904759952632826,4,"Data, plotting & general methods"
+oxinabox,6,9,0,0.001668995877718633,46,Language ecosystem & Python comparison
+p-gw,8,3,13,0.000533241714269952,10,"Optimization, matrices & solvers"
+p_f,8,4,1,0.0004974017737239135,8,"Optimization, matrices & solvers"
+palday,0,2,2,0.0005294476746686991,13,"Packages, registry & dependencies"
+papar,2,3,3,0.00029713960934734795,4,"Data, plotting & general methods"
+pat-alt,0,2,3,0.00027521074185252203,4,"Packages, registry & dependencies"
+patrick-kidger,8,6,1,0.0005214601889778523,11,"Optimization, matrices & solvers"
+pdeffebach,2,32,2,0.0031649625128796063,60,"Data, plotting & general methods"
+peng,7,2,0,0.0001968112441173121,1,"Tools, REPL & development environment"
+peremato,2,1,5,0.0003470994337303286,8,"Data, plotting & general methods"
+pfitzseb,7,6,6,0.0009001601286832559,24,"Tools, REPL & development environment"
+phantom,2,15,2,0.002125350733696544,27,"Data, plotting & general methods"
+philip,1,2,7,0.0004207591512148123,9,"Performance, arrays & multithreading"
+photor,7,1,10,0.0001921064866635791,4,"Tools, REPL & development environment"
+physh,0,1,8,0.0005852960642093001,16,"Packages, registry & dependencies"
+piechologist,2,5,2,0.00038406919445723705,8,"Data, plotting & general methods"
+pitsianis,1,5,5,0.0008883155545353659,28,"Performance, arrays & multithreading"
+pjssilva,8,2,3,0.0001723598813824323,2,"Optimization, matrices & solvers"
+platawiec,8,3,7,0.00015103413243424362,3,"Optimization, matrices & solvers"
+prittjam,9,8,8,0.0016534868955806782,30,"Types, dispatch & type stability"
+probit2011,7,2,5,0.0003602266292107098,4,"Tools, REPL & development environment"
+psterzinger,2,2,1,0.0002422435993844627,4,"Data, plotting & general methods"
+pszufe,0,1,3,0.00020429258508476773,3,"Packages, registry & dependencies"
+pulsipher,8,4,3,0.00035138522289976837,6,"Optimization, matrices & solvers"
+purplishrock,8,8,7,0.0005443574575948677,6,"Optimization, matrices & solvers"
+putianyi888,2,3,8,0.00031964622882227535,5,"Data, plotting & general methods"
+pxl-th,7,2,11,0.00021498034345932476,2,"Tools, REPL & development environment"
+pzabka,6,2,4,0.00022696598712673363,2,Language ecosystem & Python comparison
+qjulia,4,4,1,0.0006409696239952933,2,Errors & troubleshooting
+quietlight,2,1,2,0.00019789193372315381,3,"Data, plotting & general methods"
+quinnj,2,8,12,0.001301060683059288,28,"Data, plotting & general methods"
+rafael.guerra,2,104,10,0.009163058849069124,170,"Data, plotting & general methods"
+raman_kumar,2,4,9,0.0011902981128131184,13,"Data, plotting & general methods"
+raminammour,9,2,8,0.0001678786745660853,3,"Types, dispatch & type stability"
+ranocha,6,6,12,0.0006619390315899234,12,Language ecosystem & Python comparison
+ratwolf,1,1,10,0.0002680499693610503,6,"Performance, arrays & multithreading"
+rdeits,2,1,6,0.000160065036708417,4,"Data, plotting & general methods"
+reachtarunhere,6,3,11,0.0005359468149689953,6,Language ecosystem & Python comparison
+renke.kuhlmann,3,1,3,0.00022468627448127447,2,GitHub issues & bug fixing
+rfourquet,2,3,0,0.0005352961348011952,18,"Data, plotting & general methods"
+rgouveiamendes,5,2,0,0.00031958124174801304,5,"Functions, arguments & variables"
+rikh,6,6,6,0.0005482971123249543,19,Language ecosystem & Python comparison
+rmsmsgood,6,3,4,0.0005357052612464577,8,Language ecosystem & Python comparison
+robsmith11,1,3,8,0.00042742910585553436,11,"Performance, arrays & multithreading"
+robvold,2,2,11,0.0003014751314861737,1,"Data, plotting & general methods"
+rocco_sprmnt21,2,66,2,0.008089270266259866,123,"Data, plotting & general methods"
+rodolforbcoutinho,2,2,3,0.0004505623521401574,5,"Data, plotting & general methods"
+roeya,6,2,2,0.00022085151212215606,2,Language ecosystem & Python comparison
+roflmaostc,2,3,6,0.00046825363271547996,12,"Data, plotting & general methods"
+rogue26,6,2,1,0.0002455565410091177,3,Language ecosystem & Python comparison
+roi.holtzman,5,7,7,0.0013502899337362604,16,"Functions, arguments & variables"
+romantimo,5,2,8,0.0002425109285549974,3,"Functions, arguments & variables"
+ronubi,1,1,9,0.0001244272871034098,3,"Performance, arrays & multithreading"
+rud-lucien,2,2,14,0.00024780504229664625,5,"Data, plotting & general methods"
+rveltz,8,14,4,0.0017727417596440026,32,"Optimization, matrices & solvers"
+rvignolo,6,2,6,0.00021262833991426836,2,Language ecosystem & Python comparison
+ryofurue,2,12,10,0.0014842831513127218,24,"Data, plotting & general methods"
+sERRa,2,4,3,0.0004075537236414252,6,"Data, plotting & general methods"
+sadish-d,7,2,0,0.000714539986120673,20,"Tools, REPL & development environment"
+sairus7,2,8,6,0.0009649199179004213,20,"Data, plotting & general methods"
+sajjad_khan,4,2,12,0.0003023825826510679,4,Errors & troubleshooting
+samo,0,1,4,0.0002828334411795803,2,"Packages, registry & dependencies"
+sanjeev,1,1,7,0.00022104309546191689,3,"Performance, arrays & multithreading"
+sashmit,0,1,0,0.00012606175731333207,3,"Packages, registry & dependencies"
+sbacelar,6,1,0,0.00044815399195462425,11,Language ecosystem & Python comparison
+sbrisard,3,2,1,0.0002642373823805919,2,GitHub issues & bug fixing
+sbuercklin,6,3,5,0.0003090734274001307,9,Language ecosystem & Python comparison
+scheinerman,9,2,6,0.00031227231286245084,8,"Types, dispatch & type stability"
+schlichtanders,2,6,8,0.0016419165333439608,34,"Data, plotting & general methods"
+schwob,8,5,0,0.0005280465090691624,9,"Optimization, matrices & solvers"
+screw_dog,0,1,6,0.0002825270799433183,7,"Packages, registry & dependencies"
+sdanisch,2,7,4,0.0011546791412150536,23,"Data, plotting & general methods"
+sdwfrost,8,4,1,0.0008317814715437344,9,"Optimization, matrices & solvers"
+sea_slug,4,1,9,0.00029300440784284666,6,Errors & troubleshooting
+sebapersson,8,2,1,0.0002725988380044859,1,"Optimization, matrices & solvers"
+selvi-aras,8,5,3,0.0006554538083752482,10,"Optimization, matrices & solvers"
+sethaxen,2,5,3,0.0007555004888544111,13,"Data, plotting & general methods"
+sgaure,9,7,13,0.000636399241335925,14,"Types, dispatch & type stability"
+shaurya,2,3,3,0.0005925591541584915,12,"Data, plotting & general methods"
+shce,8,5,3,0.0007183225341910975,9,"Optimization, matrices & solvers"
+sidpku,2,2,4,0.00026915968081528754,2,"Data, plotting & general methods"
+sijo,2,22,2,0.0033578941554349593,79,"Data, plotting & general methods"
+simeonschaub,0,3,5,0.000485279172100541,9,"Packages, registry & dependencies"
+simonbyrne,7,2,0,0.0002649956078250577,6,"Tools, REPL & development environment"
+simsurace,1,19,12,0.002102093068503138,48,"Performance, arrays & multithreading"
+singularitti,2,4,0,0.0005809059136528055,16,"Data, plotting & general methods"
+sirion34,5,2,0,0.0003536845233874664,8,"Functions, arguments & variables"
+skleinbo,2,21,12,0.0028024406291916656,56,"Data, plotting & general methods"
+skypuppy,1,1,9,0.0002490558147622302,6,"Performance, arrays & multithreading"
+sloede,6,4,8,0.000569713003368484,12,Language ecosystem & Python comparison
+slwu89,7,2,7,0.00026253091128673284,4,"Tools, REPL & development environment"
+smac,5,3,8,0.0006488673187669682,10,"Functions, arguments & variables"
+smartalecH,3,2,6,0.0007805842820437706,20,GitHub issues & bug fixing
+snowzone5,0,1,10,0.0002388242179784261,2,"Packages, registry & dependencies"
+sob,6,6,7,0.000579828507087587,13,Language ecosystem & Python comparison
+soldin,7,3,0,0.0005201438570053931,12,"Tools, REPL & development environment"
+sostock,0,1,4,0.00033771062190890606,3,"Packages, registry & dependencies"
+sparrowhawk,2,4,0,0.0004485504158648814,10,"Data, plotting & general methods"
+sstroemer,2,3,3,0.0006949630084976618,12,"Data, plotting & general methods"
+stemann,0,4,0,0.0003950323722573025,10,"Packages, registry & dependencies"
+stepanzh,7,2,6,0.00027354356670670143,4,"Tools, REPL & development environment"
+stephancb,2,2,4,0.00017231417922235063,4,"Data, plotting & general methods"
+stephenll,2,2,0,0.00021626404833992397,5,"Data, plotting & general methods"
+stevengj,8,118,7,0.017640717712299872,305,"Optimization, matrices & solvers"
+stillyslalom,1,5,0,0.0012915906641585559,27,"Performance, arrays & multithreading"
+stockholm,3,2,9,0.0003582080152957922,4,GitHub issues & bug fixing
+suavesito,2,1,2,0.0002261696119596845,6,"Data, plotting & general methods"
+sunoru,5,1,9,0.00019991614050493125,2,"Functions, arguments & variables"
+sylvaticus,2,12,5,0.0024985260505702793,72,"Data, plotting & general methods"
+t-bltg,2,6,0,0.0007082862444849623,19,"Data, plotting & general methods"
+tamasgal,6,3,7,0.0006573465073608677,16,Language ecosystem & Python comparison
+taotree,4,1,0,0.00032220237145506343,10,Errors & troubleshooting
+tbeason,2,30,14,0.0037903330169329146,88,"Data, plotting & general methods"
+tchebycheff,2,4,8,0.0004538205427039336,12,"Data, plotting & general methods"
+tecosaur,6,8,0,0.0012844886990015778,33,Language ecosystem & Python comparison
+tfiers,7,5,5,0.0008174839234545971,23,"Tools, REPL & development environment"
+tgross35,2,2,1,0.00020814472824320164,3,"Data, plotting & general methods"
+thbake,1,2,11,0.0002021673347993849,3,"Performance, arrays & multithreading"
+this_josh,9,4,7,0.0007160144038813529,11,"Types, dispatch & type stability"
+thk686,9,2,6,0.000229279318738576,2,"Types, dispatch & type stability"
+thofma,2,3,7,0.000632686866025083,5,"Data, plotting & general methods"
+thomaskroi1996,2,1,5,0.00022904488686344994,2,"Data, plotting & general methods"
+tiZ,1,2,2,0.00040943974785438464,10,"Performance, arrays & multithreading"
+tianrluo,9,2,0,0.00020909835596254965,3,"Types, dispatch & type stability"
+tictaccat,0,6,0,0.0006568844698417397,15,"Packages, registry & dependencies"
+tim.holy,0,56,5,0.008015926314196791,143,"Packages, registry & dependencies"
+tknopp,7,2,10,0.000294324074576394,6,"Tools, REPL & development environment"
+tlienart,2,3,9,0.00046117030801648683,8,"Data, plotting & general methods"
+tmigot,8,7,3,0.0003962838536016936,7,"Optimization, matrices & solvers"
+tobydriscoll,2,1,7,0.0001606312181248956,1,"Data, plotting & general methods"
+tom-plaa,8,2,1,0.00035496934055099686,6,"Optimization, matrices & solvers"
+tomaklutfu,2,1,6,0.0002042300999233777,2,"Data, plotting & general methods"
+tomerarnon,2,7,7,0.00042539288948479953,9,"Data, plotting & general methods"
+tomkimpson,2,2,1,0.00028751694282072696,2,"Data, plotting & general methods"
+tomtom,2,7,0,0.0007236390913109768,12,"Data, plotting & general methods"
+torfjelde,8,8,13,0.001038235832963383,14,"Optimization, matrices & solvers"
+torrance,2,5,5,0.0010157933710041628,29,"Data, plotting & general methods"
+touste,2,2,9,0.00047751173211507247,7,"Data, plotting & general methods"
+tp2750,2,1,4,0.00026824359292872954,8,"Data, plotting & general methods"
+trulsf,8,3,10,0.00025227992760152066,6,"Optimization, matrices & solvers"
+trung,0,1,9,0.00020272830713508194,4,"Packages, registry & dependencies"
+tushargayan2324,6,3,4,0.0003490669058737391,4,Language ecosystem & Python comparison
+tylerjthomas9,3,2,5,0.00020900125605972998,3,GitHub issues & bug fixing
+udax,5,2,8,0.0004118859194014768,8,"Functions, arguments & variables"
+ufechner7,0,33,10,0.00848408689975522,140,"Packages, registry & dependencies"
+uje,0,2,8,0.0005138351902462123,15,"Packages, registry & dependencies"
+umbe,4,4,3,0.00046136723727636546,3,Errors & troubleshooting
+uniment,2,65,0,0.009372207396414046,146,"Data, plotting & general methods"
+unis,1,3,1,0.00018505259379090507,2,"Performance, arrays & multithreading"
+user664303,2,5,0,0.0014103670129114033,20,"Data, plotting & general methods"
+uwbanjoman,2,2,0,0.0002415273310507614,5,"Data, plotting & general methods"
+vchuravy,6,15,5,0.0018184224553024152,50,Language ecosystem & Python comparison
+vettert,0,2,10,0.0003421154349746036,8,"Packages, registry & dependencies"
+viralbshah,6,4,0,0.0002838706038842821,6,Language ecosystem & Python comparison
+visr,0,4,5,0.0003111551090498273,8,"Packages, registry & dependencies"
+vladdez,2,1,4,0.00038639676353466286,7,"Data, plotting & general methods"
+votroto,8,3,1,0.00033854482427823457,6,"Optimization, matrices & solvers"
+vsoler,2,6,2,0.0011776890348637126,22,"Data, plotting & general methods"
+vvbond,1,1,8,0.0001873448398755672,3,"Performance, arrays & multithreading"
+wakelin-g,7,2,5,0.000239065686180747,4,"Tools, REPL & development environment"
+wave_and_matter,6,2,7,0.0003028642175535713,4,Language ecosystem & Python comparison
+weymouth,1,6,11,0.0012037140494417986,18,"Performance, arrays & multithreading"
+woclass,2,4,6,0.0004071014335739109,13,"Data, plotting & general methods"
+wsmoses,6,9,1,0.000731209484294121,15,Language ecosystem & Python comparison
+wsshin,2,6,11,0.0008775631147320333,16,"Data, plotting & general methods"
+x13420x,1,7,1,0.0007389776374284197,10,"Performance, arrays & multithreading"
+xgdgsc,6,6,0,0.0007794893073655896,24,Language ecosystem & Python comparison
+xiaodai,1,3,6,0.0006081858514930944,20,"Performance, arrays & multithreading"
+xiaoxi,0,4,6,0.0002051518596706594,5,"Packages, registry & dependencies"
+xor0110,4,3,12,0.00040367930079627634,6,Errors & troubleshooting
+xtalax,2,8,1,0.0014487365311522706,17,"Data, plotting & general methods"
+xuanquansheng,2,1,2,0.000205395946961972,5,"Data, plotting & general methods"
+xxxxx,2,2,3,0.00025303838784569764,1,"Data, plotting & general methods"
+xztt,2,2,1,0.00023569907651816498,2,"Data, plotting & general methods"
+yakir12,9,3,0,0.00024187064766934813,3,"Types, dispatch & type stability"
+yewalenikhil65,5,2,4,0.00020398866293262047,1,"Functions, arguments & variables"
+yha,2,2,6,0.00015813962847905792,4,"Data, plotting & general methods"
+yoshi,2,2,1,0.0004096950944447606,6,"Data, plotting & general methods"
+zalky,9,3,2,0.00026180613468688107,3,"Types, dispatch & type stability"
+zdenek_hurak,8,4,3,0.00043335046008902026,11,"Optimization, matrices & solvers"
+zeroexcuses,7,9,0,0.0010201768287951274,19,"Tools, REPL & development environment"
+zgornel,6,6,6,0.0004726486536716548,12,Language ecosystem & Python comparison
+zhijie_sun,1,4,0,0.00045504388882787727,10,"Performance, arrays & multithreading"
+zornsllama,1,1,3,0.0004875323540328803,5,"Performance, arrays & multithreading"

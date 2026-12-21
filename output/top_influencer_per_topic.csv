@@ -1,0 +1,11 @@
+user,dominant_cluster,n,community,pagerank,degree,topic_name
+ufechner7,0,33,10,0.00848408689975522,140,"Packages, registry & dependencies"
+lmiq,1,84,8,0.013917725558850357,252,"Performance, arrays & multithreading"
+gdalle,2,61,9,0.01308008824695003,227,"Data, plotting & general methods"
+Ralph_Smith,3,7,4,0.0008610437973894604,20,GitHub issues & bug fixing
+Sahil_Khan,4,8,1,0.002170927488631775,28,Errors & troubleshooting
+DanielVandH,5,5,8,0.0014501426546260758,28,"Functions, arguments & variables"
+PetrKryslUCSD,6,41,6,0.007280878628252775,124,Language ecosystem & Python comparison
+mkitti,7,67,5,0.012057581729619172,232,"Tools, REPL & development environment"
+ChrisRackauckas,8,150,1,0.02438476239913634,288,"Optimization, matrices & solvers"
+Benny,9,64,0,0.007348552668573152,123,"Types, dispatch & type stability"

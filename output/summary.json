@@ -1,0 +1,162 @@
+{
+  "task1": {
+    "clean_messages": 20847,
+    "authors": 940,
+    "distinct_users_total": 2105,
+    "topics": 4083,
+    "date_min": "2023-01-01 04:19:15.513000+00:00",
+    "date_max": "2023-06-30 21:56:32.203000+00:00",
+    "median_words": 37.0,
+    "mean_words": 58.841559936681534,
+    "duplicates": 0,
+    "self_replies": 0,
+    "missing_author_text_linked": 0,
+    "top_categories": {
+      "General Usage": 7626,
+      "New to Julia": 3193,
+      "Performance": 2059,
+      "Optimization (Mathematical)": 1112,
+      "Internals & Design": 867,
+      "Visualization": 656,
+      "Modelling & Simulations": 655,
+      "Package Announcements": 581,
+      "Offtopic": 550,
+      "Machine Learning": 458
+    }
+  },
+  "task2": {
+    "documents_used": 18688,
+    "vocabulary_size": 8000,
+    "tfidf_shape": [
+      18688,
+      8000
+    ],
+    "top20_terms": [
+      "function",
+      "package",
+      "type",
+      "issue",
+      "error",
+      "array",
+      "variable",
+      "method",
+      "data",
+      "vector",
+      "thread",
+      "number",
+      "result",
+      "line",
+      "environment",
+      "loop",
+      "performance",
+      "language",
+      "plot",
+      "argument"
+    ]
+  },
+  "task3": {
+    "chosen_k": 10,
+    "kmeans_silhouette_sample": 0.09563468553751729,
+    "dbscan_cosine_best": {
+      "eps": 0.75,
+      "clusters": 31,
+      "noise_fraction": 0.8175,
+      "silhouette_non_noise": 0.0540920220753826
+    },
+    "svd_explained_variance": 0.07101502409627625
+  },
+  "task4": {
+    "nodes": 2105,
+    "edges": 9248,
+    "density": 0.004176187422667377,
+    "components": 1,
+    "communities": 15,
+    "modularity": 0.36994500351473564,
+    "community_sizes_top10": [
+      310,
+      188,
+      186,
+      186,
+      167,
+      166,
+      162,
+      145,
+      144,
+      118
+    ],
+    "top10_pagerank": [
+      "ChrisRackauckas",
+      "odow",
+      "stevengj",
+      "lmiq",
+      "gdalle",
+      "mkitti",
+      "nilshg",
+      "DNF",
+      "Oscar_Smith",
+      "uniment"
+    ],
+    "top_degree": [
+      "stevengj",
+      "ChrisRackauckas",
+      "lmiq",
+      "mkitti",
+      "gdalle"
+    ],
+    "top_betweenness": [
+      "ChrisRackauckas",
+      "stevengj",
+      "odow",
+      "nilshg",
+      "gdalle"
+    ],
+    "top_closeness": [
+      "stevengj",
+      "lmiq",
+      "ChrisRackauckas",
+      "gdalle",
+      "nilshg"
+    ]
+  },
+  "task5": {
+    "authors_with_dominant_topic": 940,
+    "purity": 0.33191489361702126,
+    "nmi": 0.08981970851554678,
+    "top_influencer_per_cluster": {
+      "0": "ufechner7",
+      "1": "lmiq",
+      "2": "gdalle",
+      "3": "Ralph_Smith",
+      "4": "Sahil_Khan",
+      "5": "DanielVandH",
+      "6": "PetrKryslUCSD",
+      "7": "mkitti",
+      "8": "ChrisRackauckas",
+      "9": "Benny"
+    },
+    "top_influencer_per_topic": {
+      "Packages, registry & dependencies": "ufechner7",
+      "Performance, arrays & multithreading": "lmiq",
+      "Data, plotting & general methods": "gdalle",
+      "GitHub issues & bug fixing": "Ralph_Smith",
+      "Errors & troubleshooting": "Sahil_Khan",
+      "Functions, arguments & variables": "DanielVandH",
+      "Language ecosystem & Python comparison": "PetrKryslUCSD",
+      "Tools, REPL & development environment": "mkitti",
+      "Optimization, matrices & solvers": "ChrisRackauckas",
+      "Types, dispatch & type stability": "Benny"
+    }
+  },
+  "topic_names": {
+    "0": "Packages, registry & dependencies",
+    "1": "Performance, arrays & multithreading",
+    "2": "Data, plotting & general methods",
+    "3": "GitHub issues & bug fixing",
+    "4": "Errors & troubleshooting",
+    "5": "Functions, arguments & variables",
+    "6": "Language ecosystem & Python comparison",
+    "7": "Tools, REPL & development environment",
+    "8": "Optimization, matrices & solvers",
+    "9": "Types, dispatch & type stability"
+  }
+}

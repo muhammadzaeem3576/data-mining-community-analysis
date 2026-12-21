@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+networkx
+matplotlib
+nltk
+wordcloud
+requests
+streamlit
